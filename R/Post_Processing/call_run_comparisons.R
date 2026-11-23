@@ -2,7 +2,7 @@
 source(here::here('R','Post_Processing','plot_run_comparisons.R'))
 source(here::here('R','Post_Processing','plot_run_catch_comparisons.R'))
 
-run.set.names = c('sca_fleets_revised_3_combined')
+run.set.names = c('sca_fleets_vertdist')
 dev = 'dev_07152025'
 # dev.andy = 'dev_test'
 # dev.dir = '/net/work3/EDAB/atlantis/Shared_Data/Dev_Runs/Dev_6681_20240905/'
@@ -22,7 +22,7 @@ plot_run_comparisons(
   model.names = c(dev,run.set.names),
   plot.rel = T,
   plot.diff = F,
-  plot.out = paste(figure.dir,'sca_fleets_revised_3_combined'), 
+  plot.out = paste(figure.dir,'sca_fleets_vertdist'), 
   table.out = F,
   groups = NULL,
   remove.init = F
